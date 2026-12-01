@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: df428f44a4fac7c428096b19f7edfb8c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - asteroidModel: {fileID: 2464114590945930652, guid: 9b5b291d150e1d94e8a73fab8f813491, type: 3}
+  - normalMaterial: {fileID: 1285123977670061384, guid: d89c0f05f3fe2174ba2d59eb9f63c6cc, type: 3}
+  - selectedMaterial: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
